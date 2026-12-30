@@ -23,7 +23,7 @@
     "node-forge": "^1.4.4",
     "http-proxy-middleware": "2.0.12",
     "cross-spawn": "7.1.2",
-    "websocket-driver": "0.8.0",
+    "websocket-driver": "0.8.3",
     "ws@^7": "7.5.14",
     "ws@^8": "8.23.0"
   },
