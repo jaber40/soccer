@@ -2,6 +2,9 @@ name: Dependency Validation
 
 on:
   pull_request:
+  push:
+    branches:
+      - staging
 
 permissions:
   contents: read
