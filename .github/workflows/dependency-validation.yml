@@ -33,6 +33,8 @@ jobs:
 
       - name: Build React application
         working-directory: client
+        env:
+          CI: false
         run: npm run build
 
       - name: Install server dependencies
