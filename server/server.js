@@ -1,4 +1,10 @@
 //server.js
+
+// Load env ONLY in local development
+if (process.env.NODE_ENV !== 'production') {
+  require('dotenv').config({ path: '../.env' });
+}
+
 const express = require('express');
 const cors = require('cors');
 
@@ -7,11 +13,6 @@ const countryRoutes = require('./src/routes/countryRoutes');
 const playerRoutes = require('./src/routes/playerRoutes');
 const playerSelRoutes = require('./src/routes/playerSelRoutes');
 const contactRoutes = require("./src/routes/contactRoutes");
-
-// Load env ONLY in local development
-if (process.env.NODE_ENV !== 'production') {
-  require('dotenv').config();
-}
 
 const app = express();
 
